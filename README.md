@@ -71,7 +71,7 @@ repositories {
 Then add the required packages as dependencies. Please add dependencies locally.
 ```bash
 dependencies {
-    implementation group: 'io.github.tronprotocol', name: 'libp2p', version: '2.2.9'
+    implementation group: 'io.github.tronprotocol', name: 'libp2p', version: '2.3.0'
 }
 ```
 Or if you are using the jar files as your dependencies:
@@ -94,7 +94,7 @@ dependencies {
 <dependency>
     <groupId>io.github.tronprotocol</groupId>
     <artifactId>libp2p</artifactId>
-    <version>2.2.9</version>
+    <version>2.3.0</version>
 </dependency>
 ```
 
@@ -102,8 +102,15 @@ dependencies {
 For some examples please check our [example package](src/main/java/org/tron/p2p/example).
 
 # Integrity Check
-* After February 21, 2023， releases are signed the gpg key:
+* After February 21, 2023, up to and including v2.3.0, releases are signed the gpg key:
   ```
-  pub: 1254 F859 D2B1 BD9F 66E7 107D F859 BCB4 4A28 290B
+  pub: 07B2 3298 AEA4 E006 BD9A 42DE 785F B96D 2C7C 3CA5
+  sub: 1254 F859 D2B1 BD9F 66E7 107D F859 BCB4 4A28 290B
+  uid: build@tron.network
+  ```
+* After January 3, 2027，releases are signed the new gpg key:
+  ```
+  pub: EF0D EC5E 3371 0887 3D7F 6CD8 F250 6255 6682 1CF5
+  sub: A00C 68FF 75A2 E766 F17F 4E89 5537 B049 7A79 1BAA
   uid: build@tron.network
   ```
